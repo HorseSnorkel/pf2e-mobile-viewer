@@ -1,11 +1,16 @@
 {
-  "name": "pf2e-mobile-viewer",
-  "title": "PF2e Mobile Character Sheet Viewer",
-  "description": "Access character sheets, chat, and actor tabs from mobile devices with improved UI and configuration options.",
+  "id": "pf2e-mobile-viewer",
+  "title": "PF2e Mobile Viewer",
   "version": "1.0.0",
   "author": "HorseSnorkel",
-  "minimumCoreVersion": "13",
-  "compatibleCoreVersion": "13",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "description": "Access character sheets, chat, and actor tabs from mobile devices with improved UI and configuration options.",
   "scripts": [ "mobile-viewer.js" ],
   "styles": [ "styles.css" ],
   "esmodules": [],
