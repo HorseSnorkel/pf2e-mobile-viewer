@@ -1,4 +1,7 @@
 {
+  "name": "pf2e-mobile-viewer",
+  "title": "PF2e Mobile Viewer",
+  "version": "1.0.0",
   "authors": [
     {
       "name": "HorseSnorkel",
@@ -16,16 +19,13 @@
   "flags": {
     "canUpload": true
   },
-  "id": "pf2e-mobile-viewer",
   "scripts": [
     "scripts/mobile-viewer.js"
   ],
   "styles": [
     "styles/styles.css"
   ],
-  "title": "PF2e Mobile Viewer",
   "url": "https://github.com/HorseSnorkel/pf2e-mobile-viewer",
-  "manifest": "https://raw.githubusercontent.com/HorseSnorkel/pf2e-mobile-viewer/main/module.json",
-  "download": "https://github.com/HorseSnorkel/PF2e-Mobile-Character-Sheet-Viewer/archive/master.zip",
-  "version": "1.0.0"
+  "manifest": "https://raw.githubusercontent.com/HorseSnorkel/PF2e-Mobile-Character-Sheet-Viewer/master/module.json",
+  "download": "https://github.com/HorseSnorkel/PF2e-Mobile-Character-Sheet-Viewer/archive/master.zip"
 }
