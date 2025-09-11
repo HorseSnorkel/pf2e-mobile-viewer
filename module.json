@@ -1,4 +1,5 @@
 {
+  "id": "pf2e-mobile-viewer",
   "name": "pf2e-mobile-viewer",
   "title": "PF2e Mobile Viewer",
   "version": "1.0.0",
@@ -26,6 +27,6 @@
     "styles/styles.css"
   ],
   "url": "https://github.com/HorseSnorkel/pf2e-mobile-viewer",
-  "manifest": "https://raw.githubusercontent.com/HorseSnorkel/pf2e-mobile-viewer/master/module.json",
-  "download": "https://github.com/HorseSnorkel/pf2e-mobile-viewer/archive/master.zip"
+  "manifest": "https://raw.githubusercontent.com/HorseSnorkel/PF2e-Mobile-Viewer/master/module.json",
+  "download": "https://github.com/HorseSnorkel/PF2e-Mobile-Viewer/archive/master.zip"
 }
