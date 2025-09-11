@@ -1,23 +1,30 @@
 {
-  "name": "pf2e-mobile-viewer",
-  "title": "PF2e Mobile Viewer",
-  "version": "1.0.0",
-  "author": "HorseSnorkel",
+  "authors": [
+    {
+      "name": "HorseSnorkel",
+      "email": "tordrum@orc-and-elf.com",
+      "url": "https://orc-and-elf.com",
+      "discord": "Evil_Muppets",
+      "flags": {}
+    }
+  ],
   "compatibility": {
     "minimum": "13",
     "verified": "13"
   },
+  "description": "<p>Mobile viewer for PF2e to give users access to Character Sheets and Chat without loading full scenes.</p>",
   "flags": {
     "canUpload": true
   },
-  "description": "Access character sheets, chat, and actor tabs from mobile devices with improved UI and configuration options.",
-  "scripts": [ "mobile-viewer.js" ],
-  "styles": [ "styles.css" ],
-  "esmodules": [],
-  "packs": [],
-  "languages": [],
+  "id": "pf2e-mobile-viewer",
+  "scripts": [
+    "scripts/mobile-viewer.js"
+  ],
+  "styles": [
+    "styles/styles.css"
+  ],
+  "title": "PF2e Mobile Viewer",
   "url": "https://github.com/HorseSnorkel/pf2e-mobile-viewer",
-  "manifest": "https://raw.githubusercontent.com/HorseSnorkel/pf2e-mobile-viewer/master/module.json",
-  "download": "https://github.com/HorseSnorkel/pf2e-mobile-viewer/archive/main.zip"
+  "manifest": "https://raw.githubusercontent.com/HorseSnorkel/pf2e-mobile-viewer/main/module.json",
+  "version": "1.0.0"
 }
-
